@@ -61,10 +61,17 @@ Note: Special system paths like /web, /static, /website are preserved.
     'license': 'LGPL-3',
     
     # App Store optional fields
+    # 应用商店展示图片配置说明：
+    # 1. icon.png - 应用图标（推荐尺寸：512x512 像素）
+    # 2. banner.png - 横幅图片（推荐尺寸：1000x200 或 1000x400 像素）
+    # 3. screenshot_*.png - 功能截图（推荐尺寸：1920x1080 像素）
+    # 详细说明请查看：static/description/README_IMAGES.md
     'images': [
-        # Add App Store screenshot paths (need to create screenshot files)
-        # 'static/description/banner.png',
-        # 'static/description/icon.png',
+        # 图片准备好后，取消注释以下行并添加图片路径
+        # 'static/description/banner.png',      # 横幅图片（第一张会作为横幅）
+        # 'static/description/icon.png',        # 应用图标
+        'static/description/screenshot_1.png', # 功能截图1
+        'static/description/screenshot_2.png', # 功能截图2
     ],
 }
 
